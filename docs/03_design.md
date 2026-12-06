@@ -25,3 +25,6 @@ Only `localStorage` key `lang` (wrapped in try/catch). No cookies, no server dat
 
 ## Reused components
 None. See `LICENSES.md`.
+
+## Known limitation: no Content-Security-Policy
+A CSP meta tag was suggested in the AI review (R-06) and not added. The site has no user-supplied HTML and no external assets; whether a meta CSP would conflict with content injected by the free host was not tested.

@@ -1,3 +1,2 @@
 Repository: https://github.com/aljax1/tsis01-24B031827
-Vibe coding platform: Claude (claude.ai)
-Platform project link: not applicable
+Vibe platform project: not shareable (Claude chat, claude.ai)

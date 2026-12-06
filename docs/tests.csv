@@ -9,7 +9,7 @@ T-07,AC-07,forms,Submit text 'hello',Confirmation shown,Confirmation shown,PASS,
 T-08,AC-08,accessibility,Check all <img> for alt,All images have alt,All images have alt,PASS,2026-12-06,docs/evidence/run_checks.py,
 T-09,AC-09,content,Count data-section blocks (8 required),Each exactly once,Each exactly once (desktop and mobile),PASS,2026-12-06,docs/evidence/run_checks.py,
 T-10,,errors,Load page and read console,No console errors,No console errors,PASS,2026-12-06,docs/evidence/run_checks.py,
-T-11,AC-01,manual,Another person reads RU version on phone and checks translation,"Understandable, no errors",Tester read the Russian version on a phone: text is clear and correct; menu and form work,PASS,2026-12-06,docs/04_testing.md,
-T-12,AC-02,manual,Native/fluent reader checks Kazakh letters ә ғ қ ң ө ұ ү һ і on deployed site,Characters display correctly,Tester checked the Kazakh version on the deployed site: all letters display correctly and text is correct,PASS,2026-12-06,docs/04_testing.md,
-T-13: actual = «All languages and links work on public HTTPS site», result = PASS, date = 2026-12-06, evidence = docs/evidence/t13_desktop.png
-T-14: actual = «Works the same in Chrome and  Firefox» , result = PASS, date = 2026-12-06, evidence = docs/evidence/t14_second_browser.png.т
+T-11,AC-01,manual,Another person reads RU version on phone and checks translation,"Understandable, no errors","Tester (a friend) read the Russian version on a phone: text clear and correct, menu and form worked",PASS,2026-12-06,docs/04_testing.md,
+T-12,AC-02,manual,Native/fluent reader checks Kazakh letters ә ғ қ ң ө ұ ү һ і on deployed site,Characters display correctly,Tester checked the Kazakh version on the deployed site: all letters display correctly,PASS,2026-12-06,docs/04_testing.md,
+T-13,,deployed,"Open public HTTPS URL in all 3 languages, desktop and mobile",No broken links or mixed content,"Public HTTPS site opened on desktop and phone; KK, RU, EN and menu links work",PASS,2026-12-06,docs/evidence/t13_desktop.png,
+T-14,,compatibility,Open in two different browsers,Works the same,Site opened in a second desktop browser: looks and works the same,PASS,2026-12-06,docs/evidence/t14_second_browser.png,
