@@ -1,10 +1,11 @@
-# Reflection (400-600 words)
+# Reflection
 
-## From first prompt to launch
+My first prompt asked an AI assistant (Claude) to build a trilingual personal website from my requirements and design. The first usable version was a single static page with a JavaScript dictionary for Kazakh, Russian and English. Between that first output and the launch, the main changes were content and honesty fixes. I replaced the school placeholder with my real school, removed claims I could not support, and corrected the contact section. The first version said visitors could contact me through a form, but the form sent nothing, so I changed the text to point to my GitHub profile and labelled the form as a demo.
 
-## What I verified
+Before launch I ran automated browser checks with Playwright at desktop width and at 375 px. They covered language switching, the html lang attribute, page titles, the eight required sections, image alt text, horizontal scrolling, console errors and form validation. I also tested the mobile menu. After deployment to InfinityFree I opened the HTTPS address on desktop and on a phone, and one other person read the Russian and Kazakh versions and found no problems.
 
-## Remaining limitations
+An AI review of the code gave six findings. I accepted four (misleading contact text, header covering anchored titles, English-only aria labels, dark-mode error contrast), corrected one (a noscript fallback instead of server-side rendering) and rejected one (a Content-Security-Policy meta tag, because it adds little for a site without user HTML and could break the free host). I checked the findings in the browser before recording the decisions.
 
-## Next improvement
+Remaining limitations: the contact form is a client-side demo and delivers nothing; the site relies on JavaScript for its text; the Kazakh translation was written with AI help and checked by one reader, so wording may still need polishing; compatibility was not tested across many browsers; and part of the required evidence (full AI exchange logs, PDF report, presentation) was not completed before the deadline.
 
+The next improvement is a real contact channel, such as a validated form sent to a service that hides my email address, together with server-rendered or pre-built pages for each language so the content is readable without JavaScript. I would also add a native Kazakh speaker review and automated tests that run on every commit.
