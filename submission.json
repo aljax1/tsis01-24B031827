@@ -1,0 +1,13 @@
+{
+  "student_id": "24B031827",
+  "full_name": "Kairbek Abulkhair",
+  "group": "",
+  "site_url": "https://",
+  "repo_url": "https://github.com/",
+  "release_tag": "v1.0",
+  "vibe_platform": "",
+  "vibe_project_url": "",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": ["Contact form is a client-side demo without a server"]
+}
