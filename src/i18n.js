@@ -12,7 +12,7 @@ sub1:"Бағдарламалық жасақтама инженериясы",sub2
 act1:"Топтық университеттік жобаларда команда жетекшісі.",act2:"Бағдарламалық жасақтама, желілер және деректер саласындағы практикалық жұмыс.",
 p1:"Django REST және Angular негізіндегі толық стекті веб-жоба.",p2:"Топтық жоба (Team 45): рөлдер және қолжетімділікті бақылау (backend).",p3:"Денсаулық деректері бойынша машиналық оқыту жобасы (Team 42).",
 plans:"Бағдарламалық жасақтама, желілер және деректер туралы ғылым бағыттарында тәжірибе жинап, кәсіби дамуды жалғастыру.",
-contact_txt:"Жеке деректерді жарияламау үшін хабарласу осы нысан арқылы жүзеге асады.",c_label:"Хабарламаңыз",c_send:"Жіберу",c_empty:"Хабарлама мәтінін енгізіңіз.",c_ok:"Рахмет! Хабарлама дайын (демо-нысан: сервер жоқ).",
+contact_txt:"Байланыс үшін GitHub профиліме жазыңыз, телефон мен мекенжай жарияланбайды.",nav_aria:"Негізгі мәзір",lang_aria:"Тіл",form_note:"Төмендегі нысан — демо: хабарлама серверге жіберілмейді.",c_label:"Хабарламаңыз",c_send:"Жіберу",c_empty:"Хабарлама мәтінін енгізіңіз.",c_ok:"Рахмет! Хабарлама дайын (демо-нысан: сервер жоқ).",
 privacy_txt:"Бұл сайтта тек жариялауға дайын мәліметтер бар. Телефон, мекенжай, бағалар және құжаттар жарияланбайды. Сайт cookie-файлдарды пайдаланмайды; тілді таңдау тек браузерде сақталады."},
 ru:{title:"Кайрбек Абулхаир — личный сайт",desc:"Личный сайт Кайрбека Абулхаира, студента KBTU по специальности «Информационные системы».",
 skip:"Перейти к содержимому",menu:"Меню",avatar_alt:"Аватар с инициалами Кайрбека Абулхаира",
@@ -25,7 +25,7 @@ sub1:"Программная инженерия",sub2:"Основы ИИ (неч
 act1:"Тимлид в групповых университетских проектах.",act2:"Практическая работа в области разработки ПО, сетей и данных.",
 p1:"Full-stack веб-проект на Django REST и Angular.",p2:"Групповой проект (Team 45): роли и контроль доступа (backend).",p3:"Проект по машинному обучению на медицинских данных (Team 42).",
 plans:"Продолжить развитие в разработке ПО, сетях и науке о данных и набраться практического опыта.",
-contact_txt:"Чтобы не публиковать личные данные, связь осуществляется через эту форму.",c_label:"Ваше сообщение",c_send:"Отправить",c_empty:"Введите текст сообщения.",c_ok:"Спасибо! Сообщение готово (демо-форма: сервера нет).",
+contact_txt:"Для связи пишите в мой профиль GitHub: телефон и адрес не публикуются.",nav_aria:"Главное меню",lang_aria:"Язык",form_note:"Форма ниже — демо: сообщение никуда не отправляется.",c_label:"Ваше сообщение",c_send:"Отправить",c_empty:"Введите текст сообщения.",c_ok:"Спасибо! Сообщение готово (демо-форма: сервера нет).",
 privacy_txt:"На сайте только та информация, которой я готов делиться. Телефон, адрес, оценки и документы не публикуются. Сайт не использует cookie; выбранный язык хранится только в браузере."},
 en:{title:"Kairbek Abulkhair — Personal website",desc:"Personal website of Kairbek Abulkhair, KBTU Information Systems student.",
 skip:"Skip to content",menu:"Menu",avatar_alt:"Avatar with the initials of Kairbek Abulkhair",
@@ -38,7 +38,7 @@ sub1:"Software Engineering",sub2:"AI Fundamentals (fuzzy logic, NLP)",sub3:"Data
 act1:"Team lead in group university projects.",act2:"Hands-on work in software development, networking and data.",
 p1:"Full-stack web project built with Django REST and Angular.",p2:"Group project (Team 45): roles and access control (backend).",p3:"Machine learning project on health data (Team 42).",
 plans:"Keep growing in software development, networking and data science and gain practical experience.",
-contact_txt:"To avoid publishing personal data, contact goes through this form.",c_label:"Your message",c_send:"Send",c_empty:"Please enter a message.",c_ok:"Thanks! Message prepared (demo form: no server).",
+contact_txt:"To reach me, write via my GitHub profile; phone and address are not published.",nav_aria:"Main menu",lang_aria:"Language",form_note:"The form below is a demo: the message is not sent anywhere.",c_label:"Your message",c_send:"Send",c_empty:"Please enter a message.",c_ok:"Thanks! Message prepared (demo form: no server).",
 privacy_txt:"This site contains only information I am comfortable sharing. No phone number, address, grades or documents are published. The site uses no cookies; the chosen language is stored only in your browser."}
 };
 var cur="en";

@@ -8,11 +8,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<noscript><p style="padding:16px">Kairbek Abulkhair, KBTU Information Systems student. Please enable JavaScript to read this site in Kazakh, Russian or English. GitHub: <a href="https://github.com/aljax1">aljax1</a></p></noscript>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 <header class="top">
   <strong class="brand">K. Abulkhair</strong>
   <button class="burger" data-testid="menu" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu">☰</button>
-  <nav id="nav" aria-label="Main">
+  <nav id="nav" aria-label="Main" data-i18n-aria="nav_aria">
     <a href="#intro" data-i18n="n_intro"></a>
     <a href="#education" data-i18n="n_education"></a>
     <a href="#subjects" data-i18n="n_subjects"></a>
@@ -22,7 +23,7 @@
     <a href="#contact" data-i18n="n_contact"></a>
     <a href="#privacy" data-i18n="n_privacy"></a>
   </nav>
-  <div class="langs" role="group" aria-label="Language">
+  <div class="langs" role="group" aria-label="Language" data-i18n-aria="lang_aria">
     <button data-testid="lang-kk" data-lang="kk">KK</button>
     <button data-testid="lang-ru" data-lang="ru">RU</button>
     <button data-testid="lang-en" data-lang="en">EN</button>
@@ -67,6 +68,8 @@
   <section data-section="contact" id="contact">
     <h2 data-i18n="n_contact"></h2>
     <p data-i18n="contact_txt"></p>
+    <p><a href="https://github.com/aljax1" rel="noopener">GitHub: aljax1</a></p>
+    <p class="note" data-i18n="form_note"></p>
     <form id="cform" novalidate>
       <label for="cmsg" data-i18n="c_label"></label>
       <textarea id="cmsg" name="msg" rows="4" maxlength="1000" required></textarea>

@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24b031827.freedev.app
 Commit: v1.0
 Test credentials: not required
 Known limitations: Contact form is a client-side demo without a server.

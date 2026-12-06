@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/aljax1/tsis01-24B031827
+Vibe coding platform: Claude (claude.ai)
+Platform project link: not applicable
