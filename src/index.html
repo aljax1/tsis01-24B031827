@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kairbek Abulkhair — Personal website</title>
+<meta name="description" content="Personal website of Kairbek Abulkhair, KBTU Information Systems student.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="top">
+  <strong class="brand">K. Abulkhair</strong>
+  <button class="burger" data-testid="menu" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu">☰</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#intro" data-i18n="n_intro"></a>
+    <a href="#education" data-i18n="n_education"></a>
+    <a href="#subjects" data-i18n="n_subjects"></a>
+    <a href="#activities" data-i18n="n_activities"></a>
+    <a href="#projects" data-i18n="n_projects"></a>
+    <a href="#plans" data-i18n="n_plans"></a>
+    <a href="#contact" data-i18n="n_contact"></a>
+    <a href="#privacy" data-i18n="n_privacy"></a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-testid="lang-kk" data-lang="kk">KK</button>
+    <button data-testid="lang-ru" data-lang="ru">RU</button>
+    <button data-testid="lang-en" data-lang="en">EN</button>
+  </div>
+</header>
+<main id="main">
+  <section data-section="intro" id="intro">
+    <img class="avatar" src="assets/avatar.svg" width="120" height="120" alt="" data-i18n-alt="avatar_alt">
+    <h1 data-i18n="h1"></h1>
+    <p class="lead" data-i18n="tagline"></p>
+    <p data-i18n="intro"></p>
+  </section>
+  <section data-section="education" id="education">
+    <h2 data-i18n="n_education"></h2>
+    <ul>
+      <li data-i18n="edu1"></li>
+      <li data-i18n="edu2"></li>
+    </ul>
+  </section>
+  <section data-section="subjects" id="subjects">
+    <h2 data-i18n="n_subjects"></h2>
+    <ul>
+      <li data-i18n="sub1"></li><li data-i18n="sub2"></li><li data-i18n="sub3"></li><li data-i18n="sub4"></li>
+    </ul>
+  </section>
+  <section data-section="activities" id="activities">
+    <h2 data-i18n="n_activities"></h2>
+    <ul><li data-i18n="act1"></li><li data-i18n="act2"></li></ul>
+  </section>
+  <section data-section="projects" id="projects">
+    <h2 data-i18n="n_projects"></h2>
+    <div class="cards">
+      <article><h3>KBTU PickUp</h3><p data-i18n="p1"></p></article>
+      <article><h3>Food Delivery System</h3><p data-i18n="p2"></p></article>
+      <article><h3>Health Predictors</h3><p data-i18n="p3"></p></article>
+    </div>
+  </section>
+  <section data-section="plans" id="plans">
+    <h2 data-i18n="n_plans"></h2>
+    <p data-i18n="plans"></p>
+  </section>
+  <section data-section="contact" id="contact">
+    <h2 data-i18n="n_contact"></h2>
+    <p data-i18n="contact_txt"></p>
+    <form id="cform" novalidate>
+      <label for="cmsg" data-i18n="c_label"></label>
+      <textarea id="cmsg" name="msg" rows="4" maxlength="1000" required></textarea>
+      <button type="submit" data-i18n="c_send"></button>
+      <p id="cerr" role="alert" class="err" hidden></p>
+    </form>
+  </section>
+  <section data-section="privacy" id="privacy">
+    <h2 data-i18n="n_privacy"></h2>
+    <p data-i18n="privacy_txt"></p>
+  </section>
+</main>
+<footer><small>© 2026 Kairbek Abulkhair</small></footer>
+<script src="i18n.js"></script>
+</body>
+</html>
