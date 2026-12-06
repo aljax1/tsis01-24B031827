@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (KK/RU/EN) from every main page,high,1
+FR-02,FR,,Selected language is remembered in the browser,medium,2
+FR-03,FR,,Home section with short introduction,high,1
+FR-04,FR,,"Education section: KBTU, major, previous high school",high,1
+FR-05,FR,,Completed subjects section,high,1
+FR-06,FR,,Activities and projects sections,medium,1
+FR-07,FR,,Future plans section,medium,1
+FR-08,FR,,"Contact form with input validation, without exposing personal data",medium,2
+FR-09,FR,,Short privacy statement,high,1
+NFR-01,NFR,,"Responsive layout on desktop and mobile (375 px, no horizontal scroll)",high,1
+NFR-02,NFR,,Usability: clear navigation reachable on mobile via menu button,medium,1
+NFR-03,NFR,,"Accessibility: alt text, keyboard focus, skip link, correct html lang",high,1
+NFR-04,NFR,,"Privacy: no phone, address, grades, documents or private photos",high,1
+NFR-05,NFR,,"Security: HTTPS only, no secrets in repository, no inline user HTML",high,2
+NFR-06,NFR,,"Performance: no external dependencies, page under 200 KB",medium,2
+NFR-07,NFR,,"Maintainability: all texts in one translation dictionary, no framework",medium,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh and html lang is kk",high,1
+US-03,US,FR-01,As a visitor I want to read the site in English,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then all text is English and html lang is en",high,1
+US-04,US,NFR-01,As a mobile visitor I want a layout that fits my screen,high,1
+AC-04,AC,US-04,"Given a 375 px wide screen, When I open the site, Then there is no horizontal scrolling",high,1
+AC-05,AC,US-04,"Given a 375 px wide screen, When I tap the menu button, Then navigation links appear",medium,1
+US-05,US,FR-08,As a visitor I want to send a message safely,medium,2
+AC-06,AC,US-05,"Given an empty message, When I press Send, Then an error message is shown",medium,2
+AC-07,AC,US-05,"Given a non-empty message, When I press Send, Then a confirmation is shown",medium,2
+US-06,US,NFR-03,As a visitor using assistive technology I want accessible content,high,2
+AC-08,AC,US-06,"Given any page, When it loads, Then every image has alt text and language buttons are keyboard-focusable",high,2
+AC-09,AC,US-06,"Given the site in any language, When I read the page, Then sections intro, education, subjects, activities, projects, plans, contact and privacy exist",high,1

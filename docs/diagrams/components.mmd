@@ -1,0 +1,8 @@
+classDiagram
+    class IndexHtml{ +sections[data-section] +buttons[data-testid] }
+    class StyleCss{ +tokens +responsive +dark mode }
+    class I18nJs{ +T: dictionary(kk,ru,en) +apply(lang) +initial() }
+    class ContactForm{ +validate() }
+    IndexHtml --> StyleCss
+    IndexHtml --> I18nJs
+    I18nJs --> ContactForm

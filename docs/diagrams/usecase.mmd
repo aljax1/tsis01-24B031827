@@ -1,0 +1,14 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (index.html)
+    participant J as i18n.js
+    V->>B: Open site
+    B->>J: init()
+    J->>J: read #hash / localStorage / navigator.language
+    J-->>B: apply(lang): set html lang, title, texts
+    V->>B: Click RU / KK / EN
+    B->>J: apply(lang)
+    J-->>B: update DOM + save lang in localStorage
+    V->>B: Submit contact form
+    B->>J: validate message
+    J-->>V: error or confirmation

@@ -1,0 +1,15 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,"Open home, click RU","Russian text, html lang=ru","Russian text, html lang=ru, no empty text",PASS,2026-12-06,docs/evidence/run_checks.py,
+T-02,AC-02,language,"Open home, click KK","Kazakh text, html lang=kk","Kazakh text, html lang=kk, no empty text",PASS,2026-12-06,docs/evidence/run_checks.py,
+T-03,AC-03,language,"Open home, click EN","English text, html lang=en","English text, html lang=en, no empty text",PASS,2026-12-06,docs/evidence/run_checks.py,
+T-04,AC-04,responsive,Open at 375 px width,scrollWidth <= innerWidth,No horizontal scroll,PASS,2026-12-06,docs/evidence/mobile_en.png,
+T-05,AC-05,responsive,At 375 px click menu button,Navigation visible,Menu closed by default; after tapping menu button all nav links are visible,PASS,2026-12-06,docs/evidence/t05.png,
+T-06,AC-06,forms,Submit empty message,Error shown,Error visible,PASS,2026-12-06,docs/evidence/run_checks.py,
+T-07,AC-07,forms,Submit text 'hello',Confirmation shown,Confirmation shown,PASS,2026-12-06,docs/evidence/run_checks.py,
+T-08,AC-08,accessibility,Check all <img> for alt,All images have alt,All images have alt,PASS,2026-12-06,docs/evidence/run_checks.py,
+T-09,AC-09,content,Count data-section blocks (8 required),Each exactly once,Each exactly once (desktop and mobile),PASS,2026-12-06,docs/evidence/run_checks.py,
+T-10,,errors,Load page and read console,No console errors,No console errors,PASS,2026-12-06,docs/evidence/run_checks.py,
+T-11,AC-01,manual,Another person reads RU version on phone and checks translation,"Understandable, no errors",Tester read the Russian version on a phone: text is clear and correct; menu and form work,PASS,2026-12-06,docs/04_testing.md,
+T-12,AC-02,manual,Native/fluent reader checks Kazakh letters ә ғ қ ң ө ұ ү һ і on deployed site,Characters display correctly,Tester checked the Kazakh version on the deployed site: all letters display correctly and text is correct,PASS,2026-12-06,docs/04_testing.md,
+T-13: actual = «All languages and links work on public HTTPS site», result = PASS, date = 2026-12-06, evidence = docs/evidence/t13_desktop.png
+T-14: actual = «Works the same in Chrome and  Firefox» , result = PASS, date = 2026-12-06, evidence = docs/evidence/t14_second_browser.png.т
